@@ -4,11 +4,11 @@ I'm a third-year Computer Science student at Addis Ababa University interested i
 
 Currently:
 
-* ⚛️ AI/ML Intern and Quantum Team member at **iCog Labs**
-* 🤖 Working on **Quantum Machine Learning and Quantum Circuit Optimization**
-* 💻 Software Engineering Trainee at **A2SV**
-* 🧠 Researching **Variational Quantum Circuits (VQCs) and Quantum Neural Networks (QNNs)
-* 🌐 Building full-stack applications and exploring intelligent systems
+* AI/ML Intern and Quantum Team member at **iCog Labs**
+* Working on **Quantum Machine Learning and Quantum Circuit Optimization**
+* Software Engineering Trainee at **A2SV**
+* Researching **Variational Quantum Circuits (VQCs) and Quantum Neural Networks (QNNs)
+* Building full-stack applications and exploring intelligent systems
 
 ## Technologies
 
@@ -50,19 +50,19 @@ Currently:
 
 ## Featured Projects
 
-### ⚛️ QNN-VQC Research
-### 🧬 GNN-Tox21
-### 🔗 Category Theory Defense
-### 🌌 OpenGL Solar System
-### 💻 A2SV Solved Questions
+QNN-VQC Research
+GNN-Tox21
+Category Theory Defense
+OpenGL Solar System
+A2SV Solved Questions
 
 ## What I'm Currently Exploring
 
-* ⚛️ Quantum Machine Learning
-* 🔬 Quantum Circuit Optimization
-* 🔗 ZX-Calculus & Quantum Circuit Synthesis
-* 🧠 Variational Quantum Algorithms
-* 🤖 Graph Neural Networks
-* 🌐 Full-Stack Development
-* 🚀 AI-powered applications
+* Quantum Machine Learning
+* Quantum Circuit Optimization
+* ZX-Calculus & Quantum Circuit Synthesis
+* Variational Quantum Algorithms
+* Graph Neural Networks
+* Full-Stack Development
+* AI-powered applications
 

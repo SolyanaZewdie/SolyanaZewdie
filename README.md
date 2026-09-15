@@ -1,4 +1,4 @@
-# Hi, I'm Solyana 👋
+# Hi, I'm Solyana 
 
 I'm a third-year Computer Science student at Addis Ababa University interested in Quantum Computing, Artificial Intelligence, Machine Learning, and Software Engineering.
 
